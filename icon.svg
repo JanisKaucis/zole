@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="8" y="8" width="112" height="112" rx="20" fill="#1f5a3a"/>
+  <rect x="30" y="22" width="56" height="80" rx="8" fill="#fff" transform="rotate(-10 58 62)"/>
+  <rect x="44" y="26" width="56" height="80" rx="8" fill="#fff" stroke="#1f5a3a" stroke-width="3" transform="rotate(8 72 66)"/>
+  <text x="74" y="80" font-family="Segoe UI Symbol, DejaVu Sans, sans-serif" font-size="44" fill="#c62828" text-anchor="middle" transform="rotate(8 72 66)">♦</text>
+</svg>
